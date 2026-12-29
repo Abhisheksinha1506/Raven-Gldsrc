@@ -2,6 +2,9 @@
 
 A sandbox modification for Half-Life featuring custom rendering systems, Quake 1 model support, and experimental game entities.
 
+
+![Raven-Gldsrc Architecture](docs/architecture.svg)
+
 ## Overview
 
 **Raven** is an experimental Half-Life mod created by Andrew Lucas. It serves as a sandbox for testing various game engine modifications, including custom rendering pipelines, cross-game model loading, and new entity types.
