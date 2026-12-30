@@ -2,29 +2,7 @@
 
 A sandbox modification for Half-Life featuring custom rendering systems, Quake 1 model support, and experimental game entities.
 
-![Raven-Gldsrc Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (C++/C)"]
-        UI["player.cpp, nodes.cpp"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["CMarine"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Folder map of Raven-Gldsrc](docs/folder-map.svg)
 
 ## Overview
 
